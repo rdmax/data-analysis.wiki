@@ -66,6 +66,24 @@ The goal was to first increase their efficiency and given the time constraint th
 * Org space
 * Personal space
 
+## Perf score
+![image](https://github.com/rdmax/data-analysis/assets/19284346/133690a5-4ab7-430c-8a87-7ce59e63100a)
+https://gtmetrix.com/reports/data-analysis-rdmax.vercel.app/y9BuRU9Y/
+
+## Scrolling perf 
+with over 800 rows and rapid scrolling
+![image](https://github.com/rdmax/data-analysis/assets/19284346/25b8e103-f183-4feb-9f8f-38416b5def4a)
+
+## External libraries
+
+* [Vuetify](https://vuetifyjs.com)
+* [json-as-xlsx](https://www.npmjs.com/package/json-as-xlsx)
+* [json-to-csv-export](https://www.npmjs.com/package/json-to-csv-export) 
+
+## Performance optimizations
+
+* To help with large data sets the virtual scrolling tactics was applied. For it the component [VDataTableVirtual ](https://vuetifyjs.com/en/components/data-tables/virtual-tables) was used  
+
 ## Screenshots
 
 ### Landing page
@@ -105,21 +123,3 @@ NOTE - Only Execute, Clear actions are working. Other actions are dummy placemen
 
 ## Save options [Mock]
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/68c80b96-ad04-45f2-a609-0d7784d78576)
-
-## Perf score
-![image](https://github.com/rdmax/data-analysis/assets/19284346/133690a5-4ab7-430c-8a87-7ce59e63100a)
-https://gtmetrix.com/reports/data-analysis-rdmax.vercel.app/y9BuRU9Y/
-
-## Scrolling perf 
-with over 800 rows and rapid scrolling
-![image](https://github.com/rdmax/data-analysis/assets/19284346/25b8e103-f183-4feb-9f8f-38416b5def4a)
-
-## External libraries
-
-* [Vuetify](https://vuetifyjs.com)
-* [json-as-xlsx](https://www.npmjs.com/package/json-as-xlsx)
-* [json-to-csv-export](https://www.npmjs.com/package/json-to-csv-export) 
-
-## Performance optimizations
-
-* To help with large data sets the virtual scrolling tactics was applied. For it the component [VDataTableVirtual ](https://vuetifyjs.com/en/components/data-tables/virtual-tables) was used  
