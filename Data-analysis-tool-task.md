@@ -75,7 +75,7 @@ The goal was to first increase their efficiency and given the time constraint th
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/866f7e28-f1ad-41ba-9149-8b226cc00acb)
 
 ## Database picker [Working]
-NOTE - Only Northwind database has canned data, others are empty
+NOTE - Only Northwind database has canned data, others are empty  
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/5d4b6db0-b711-4056-af4e-90ee9e24ff5a)
 
 ## Table selector and filter [Working]
@@ -85,7 +85,7 @@ NOTE - Only Northwind database has canned data, others are empty
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/f15a2b3a-5745-4ab6-86bf-b57479e2387a)
 
 ## Query editor and controls [Working]
-NOTE - Only Execute, Clear actions are working. Other actions are dummy placements
+NOTE - Only Execute, Clear actions are working. Other actions are dummy placements  
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/05067c2d-ebbd-4cdd-b603-0cf20cdea361)
 
 ## Export options [Working]
