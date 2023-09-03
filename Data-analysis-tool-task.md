@@ -119,3 +119,7 @@ with over 800 rows and rapid scrolling
 * [Vuetify](https://vuetifyjs.com)
 * [json-as-xlsx](https://www.npmjs.com/package/json-as-xlsx)
 * [json-to-csv-export](https://www.npmjs.com/package/json-to-csv-export) 
+
+## Performance optimizations
+
+* To help with large data sets the virtual scrolling tactics was applied. For it the component [VDataTableVirtual ](https://vuetifyjs.com/en/components/data-tables/virtual-tables) was used  
