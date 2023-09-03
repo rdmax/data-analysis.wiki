@@ -64,6 +64,21 @@ The goal was to first increase their efficiency and given the time constraint th
 * Org space
 * Personal space
 
+## Screenshots
+
+### Landing page
+![image](https://github.com/rdmax/data-analysis/assets/19284346/69c26d72-4aa9-4139-bb68-0159eb3b142d)
+
+## Connector chooser [Placeholder]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/866f7e28-f1ad-41ba-9149-8b226cc00acb)
+
+## Database picker [Working]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/5d4b6db0-b711-4056-af4e-90ee9e24ff5a)
+
+## Table selector and filter [Working]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/a1fc928d-4505-4bfb-af49-aad190465616)
+
+
 ## Perf score
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/133690a5-4ab7-430c-8a87-7ce59e63100a)
 https://gtmetrix.com/reports/data-analysis-rdmax.vercel.app/y9BuRU9Y/
