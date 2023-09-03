@@ -10,7 +10,7 @@ Who will use the product?
 A data analyst must be efficient  
 They will use this tool for most part of the day, so a basic sql editor will not cut the deal. It has to be in the direction of tools like tableau or Looker
 
-To understand a data analyst's daily needs for their job, a small online research was done  
+To understand a data analyst's daily needs for their job, a small [online research](https://github.com/rdmax/data-analysis/wiki/Data-analysis-tool-task#references) was done  
 
 #### The following needs from a sql editor like tool were identified  
 
