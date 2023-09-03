@@ -75,6 +75,7 @@ The goal was to first increase their efficiency and given the time constraint th
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/866f7e28-f1ad-41ba-9149-8b226cc00acb)
 
 ## Database picker [Working]
+NOTE - Only Northwind database has canned data, others are empty
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/5d4b6db0-b711-4056-af4e-90ee9e24ff5a)
 
 ## Table selector and filter [Working]
