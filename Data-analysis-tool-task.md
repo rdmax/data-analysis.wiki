@@ -123,3 +123,12 @@ NOTE - Only Execute, Clear actions are working. Other actions are dummy placemen
 
 ## Save options [Mock]
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/68c80b96-ad04-45f2-a609-0d7784d78576)
+
+## References
+
+GUI Query Builder [Link](https://skyvia.com/query/)  
+![image](https://github.com/rdmax/data-analysis/assets/19284346/da6152a0-709b-462a-b3b5-10ddcee02337)
+
+Data analyst tools [Link](https://www.youtube.com/watch?v=mccsmoh2_3c&t=1316s&pp=ygUSZGF0YSBhbmFseXN0IHRvb2xz)
+
+Data analyst roles and responsibilities [Link](https://www.youtube.com/watch?v=nhyomoZS30M)
