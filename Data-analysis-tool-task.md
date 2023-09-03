@@ -84,7 +84,8 @@ NOTE - Only Northwind database has canned data, others are empty
 ## Query builder with reset [Working]
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/f15a2b3a-5745-4ab6-86bf-b57479e2387a)
 
-## Query editor and controls [Working - Execute, Clear actions]
+## Query editor and controls [Working]
+NOTE - Only Execute, Clear actions are working. Other actions are dummy placements
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/05067c2d-ebbd-4cdd-b603-0cf20cdea361)
 
 ## Export options [Working]
