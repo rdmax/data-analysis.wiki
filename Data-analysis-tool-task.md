@@ -78,6 +78,29 @@ The goal was to first increase their efficiency and given the time constraint th
 ## Table selector and filter [Working]
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/a1fc928d-4505-4bfb-af49-aad190465616)
 
+## Query builder with reset [Working]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/f15a2b3a-5745-4ab6-86bf-b57479e2387a)
+
+## Query editor and controls [Working - Execute, Clear actions]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/05067c2d-ebbd-4cdd-b603-0cf20cdea361)
+
+## Export options [Working]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/103c3b10-4734-45fb-a113-947d0c7d0ea5)
+
+## Saved and recent queries [Working]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/cca6dbb2-7e3c-4aa5-bcd7-59155febcf6b)
+
+## Results with support large data sets [Working]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/1b862f8c-c602-4d79-bb84-c0e204ea49bd)
+
+## Schema view [Working]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/5056eb3b-1bd2-4138-a9d7-154dcca35d80)
+
+## Share view [Mock]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/e5866ace-161c-4c5a-9448-3e4a692123d0)
+
+## Save options [Mock]
+![image](https://github.com/rdmax/data-analysis/assets/19284346/68c80b96-ad04-45f2-a609-0d7784d78576)
 
 ## Perf score
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/133690a5-4ab7-430c-8a87-7ce59e63100a)
