@@ -130,5 +130,8 @@ GUI Query Builder [Link](https://skyvia.com/query/)
 ![image](https://github.com/rdmax/data-analysis/assets/19284346/da6152a0-709b-462a-b3b5-10ddcee02337)
 
 Data analyst tools [Link](https://www.youtube.com/watch?v=mccsmoh2_3c&t=1316s&pp=ygUSZGF0YSBhbmFseXN0IHRvb2xz)
+![image](https://github.com/rdmax/data-analysis/assets/19284346/ea02655b-3f17-4ece-a95d-0d55fec4fef8)
 
 Data analyst roles and responsibilities [Link](https://www.youtube.com/watch?v=nhyomoZS30M)
+![image](https://github.com/rdmax/data-analysis/assets/19284346/14352803-b75a-41d1-bd15-b71a2375e746)
+
