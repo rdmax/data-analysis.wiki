@@ -4,7 +4,6 @@ Who will use the product?
 
 ## Personas
 * Data analyst
-* Business owners (stake holders of data analyst)
 
 ### Data Analyst's needs  
 A data analyst must be efficient  
@@ -48,18 +47,12 @@ The goal was to first increase their efficiency and given the time constraint th
 
 ##### NOTE - the data validations and XSS checks could not be added in time
 
-### Business owner's needs
-
-* Consume information via dashboards
-* Share access to data based on roles
-* Get reports on data governance
-
-#### NOTE - The dashboard and role based access was prioritized but due to time constraint was not picked
-
 ### Common needs
 
 #### Delighters (not implemented)
 
+* Dashboard and reports
+* Role based access
 * Tabbed UX
 * Pin in schema browser
 * See popularity in Schema browser
